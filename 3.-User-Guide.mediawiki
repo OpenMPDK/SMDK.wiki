@@ -1,0 +1,14 @@
+# 3.1 Installation Guide
+## 3.1.1 Installation
+**Step 1: Clone source code from GitHub**
+You can access SMDK source code on https://github.com/OpenMPDK/SMDK
+```
+$ cd /path/to/clone
+$ git clone https://github.com/OpenMPDK/SMDK.git
+```
+|     Directory name    |     Description                                                                                                  |
+|-----------------------|------------------------------------------------------------------------------------------------------------------|
+|     lib               |     A   directory with SMDK kernel, allocator, and other OSSs.                                                   |
+|     script            |     A   directory with script to download package dependencies.                                                  |
+|     src/test          |     A   directory with source code and scripts for various test cases.                                           |
+|     src/app           |     A   directory with application running scripts for IMDB(Redis, Memcached) and   ML/AI(BERT, NASNet), etc.    |
